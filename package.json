@@ -1,0 +1,48 @@
+{
+  "name": "sae",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.1",
+    "axios": "^1.4.0",
+    "cookie": "^0.5.0",
+    "date-fns": "^2.30.0",
+    "flatpickr": "^4.6.13",
+    "gsap": "^3.11.5",
+    "iron-session": "^6.3.1",
+    "moment": "^2.29.4",
+    "next": "14.2.12",
+    "next-intl": "^3.19.3",
+    "react": "^18",
+    "react-calendar": "^4.6.0",
+    "react-dom": "^18",
+    "react-facebook": "^9.0.12",
+    "react-infinite-scroll-component": "^6.1.0",
+    "react-share": "^4.4.1",
+    "react-slick": "^0.29.0",
+    "react-social-media-embed": "^2.3.5",
+    "react-twitter-embed": "^4.0.4",
+    "react-youtube": "^10.1.0",
+    "sass": "^1.62.1",
+    "sharp": "^0.33.5",
+    "slick-carousel": "^1.8.1",
+    "sweetalert2": "^11.7.5",
+    "video-react": "^0.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.12",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
